@@ -11,13 +11,13 @@ body{
 .fotoportfolio{
 background-color:#0f0f0f;
     width: 340px;
-    border-radius: 50px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     transition: transform 0.4s ease, box-shadow 0.4s ease;
     overflow: visible;
     text-align: center;
     margin: auto;
-    width: 40%;
+    width: auto;
+    max-width: 150px;
 }
 
 .tags span{
