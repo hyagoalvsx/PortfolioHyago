@@ -139,3 +139,33 @@ hr{
     background-color: #ffffff;
     color: #ff0000;
 }
+
+@media (max-width: 768px){
+
+    .container{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    h1{
+        font-size: 32px;
+    }
+
+    p{
+        font-size: 16px;
+        line-height: 28px;
+    }
+
+    .botoes{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .foto img{
+        width: 220px;
+        max-width: 100%;
+        height: auto;
+    }
+
+}
